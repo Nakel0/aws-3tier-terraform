@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+terraform/.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.backup
+
+# Variables & Secrets
+*.tfvars
+*.pem
+
+# Mac
+.DS_Store
